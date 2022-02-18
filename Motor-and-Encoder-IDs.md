@@ -5,3 +5,6 @@
 | Drive Encoder           | 1        | 2        | 3        | 4        |          |          |          |          |
 |                         | FL       | FR       | RL       | RR       |          |          |          |          |
 |                         |          |          |          |          |          |          |          |          |
+
+Table generated using:
+https://www.tablesgenerator.com/markdown_tables#
