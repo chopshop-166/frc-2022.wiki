@@ -4,7 +4,7 @@
 |                           | FL Drive        | FL Steer        | FR Drive      | FR Steer          | RL Drive          | RL Steer | RR Drive | RR Steer |
 | Drive Encoder             | 1               | 2               | 3             | 4                 |                   |          |          |          |
 |                           | FL              | FR              | RL            | RR                |                   |          |          |          |
-|
+|                           |                 |                 |               |                   |                   |          |          |          |
 | Climber Motor Controllers | 9               | 10              |               |                   |                   |          |          |          |
 |                           | L Climb         | R Climb         |               |                   |                   |          |          |          |
 | Climber Switches          | 1               | 2               | 3             | 4                 |                   |          |          |          |
@@ -18,5 +18,4 @@
 | Shooter                   | 15              | 16              |               |                   |                   |          |          |          |
 |                           | Shooter Motor 1 | Shooter Motor 2 |               |                   |                   |          |          |          |
 
-Table generated using:
-https://www.tablesgenerator.com/markdown_tables#
+Made Using: https://www.tablesgenerator.com/markdown_tables#
