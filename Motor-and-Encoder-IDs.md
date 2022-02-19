@@ -5,7 +5,6 @@
 | Drive Encoder             | 1               | 2               | 3             | 4                 |                   |          |          |          |
 |                           | FL              | FR              | RL            | RR                |                   |          |          |          |
 
-|
 | Climber Motor Controllers | 9               | 10              |               |                   |                   |          |          |          |
 |                           | L Climb         | R Climb         |               |                   |                   |          |          |          |
 | Climber Switches          | 1               | 2               | 3             | 4                 |                   |          |          |          |
