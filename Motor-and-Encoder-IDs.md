@@ -14,6 +14,8 @@
 |                           | Intake Deploy   | Intake Deploy 2 | Intake Roller | Transporter Upper | Transporter Lower |          |          |          |
 | Intake Switches           | 5               | 6               |               |                   |                   |          |          |          |
 |                           | Outer Limit     | Inner Limit     |               |                   |                   |          |          |          |
+| Intake Digital Inputs     | 0               |                 |               |                   |                   |          |          |          |
+|                           | Ball Sensor     |                 |               |                   |                   |          |          |          |
 |                           |                 |                 |               |                   |                   |          |          |          |
 | Shooter                   | 15              | 16              |               |                   |                   |          |          |          |
 |                           | Shooter Motor 1 | Shooter Motor 2 |               |                   |                   |          |          |          |
