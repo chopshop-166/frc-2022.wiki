@@ -16,3 +16,6 @@ The values returned from this are the raw binary values from the sensor's ADC wh
 
 ## getRawColor
 This packages the seperate values from `getRed`, `getGreen`, `getBlue`, and `getIR` into a `RawColor` object.
+
+## getProximity
+This gets the raw 11 bit value from the proximity sensor. The values get higher when the object is closer and lower when the object is farther away.
